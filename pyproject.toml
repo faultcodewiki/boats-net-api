@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boats-net-api"
+version = "0.1.0"
+description = "Official Python client for Boats.net OEM Marine & Outboard Parts Price, Stock & Fitment Scraper API"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+  {name = "Industrial Data Labs"}
+]
+keywords = [
+  "boats-net",
+  "marine-parts",
+  "outboard-parts",
+  "oem-parts",
+  "yamaha-marine",
+  "mercury-marine",
+  "scraper",
+  "apify"
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Libraries :: Python Modules"
+]
+dependencies = [
+  "apify-client>=1.6.0"
+]
+
+[project.urls]
+"Homepage" = "https://parts.faultcodewiki.com"
+"Apify Actor" = "https://apify.com/faultcodewiki/boats-net-scraper"
+"Repository" = "https://github.com/faultcodewiki/boats-net-api"
